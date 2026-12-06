@@ -1,0 +1,1586 @@
+{
+  "bible_translation": [
+    {
+      "name": "id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "abbreviation",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "language_code",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "dialect",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "edition",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "source_url",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "source_format",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "source_sha256",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "license_name",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "license_url",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "versification_note",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "loaded_at",
+      "type": "timestamp with time zone",
+      "nullable": "NO",
+      "default": "now()"
+    }
+  ],
+  "book": [
+    {
+      "name": "id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "osis_name",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "book_name",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "short_name",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "testament",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "book_div",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "book_order",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "chapter_count",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "verse_count",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "raw",
+      "type": "jsonb",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "book_writer": [
+    {
+      "name": "book_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "person_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "chapter": [
+    {
+      "name": "id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "book_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "osis_ref",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "chapter_num",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "raw",
+      "type": "jsonb",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "chapter_writer": [
+    {
+      "name": "chapter_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "person_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "crosswalk_person": [
+    {
+      "name": "person_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "tipnr_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "ustrong",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "matched_category",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "method",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "confidence",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "overlap",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "theo_verses",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "tipnr_refs",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "n_candidates",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "alt_candidates",
+      "type": "jsonb",
+      "nullable": "YES",
+      "default": null
+    }
+  ],
+  "crosswalk_person_override": [
+    {
+      "name": "person_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "tipnr_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "note",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "decided",
+      "type": "timestamp with time zone",
+      "nullable": "YES",
+      "default": "now()"
+    }
+  ],
+  "crosswalk_place": [
+    {
+      "name": "place_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "tipnr_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "ustrong",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "matched_category",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "method",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "confidence",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "overlap",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "theo_verses",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "tipnr_refs",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "n_candidates",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "alt_candidates",
+      "type": "jsonb",
+      "nullable": "YES",
+      "default": null
+    }
+  ],
+  "easton": [
+    {
+      "name": "id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "term_label",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "dict_text",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "raw",
+      "type": "jsonb",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "event": [
+    {
+      "name": "id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "event_num",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "start_date",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "duration",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "sort_key",
+      "type": "double precision",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "predecessor_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "part_of_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "notes",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "raw",
+      "type": "jsonb",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "event_location": [
+    {
+      "name": "event_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "place_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "event_participant": [
+    {
+      "name": "event_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "person_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "event_verse": [
+    {
+      "name": "event_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "verse_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "lexicon": [
+    {
+      "name": "dstrong",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "lang",
+      "type": "character",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "estrong",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "ustrong",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "script",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "translit",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "morph",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "gloss",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "meaning",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "relation",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "source",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    }
+  ],
+  "people_group": [
+    {
+      "name": "id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "group_name",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "raw",
+      "type": "jsonb",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "period": [
+    {
+      "name": "id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "raw",
+      "type": "jsonb",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "person": [
+    {
+      "name": "id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "person_num",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "person_lookup",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "surname",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "is_proper_name",
+      "type": "boolean",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "gender",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "birth_year",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "death_year",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "birth_place_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "death_place_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "display_title",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "also_called",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "slug",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "easton_text",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "strongs",
+      "type": "ARRAY",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "tipnr_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "raw",
+      "type": "jsonb",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "entity_type",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "display_label",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_title",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_disambiguation_label",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_short_description",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_prominence",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_basis",
+      "type": "ARRAY",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_title_fact_ranks",
+      "type": "ARRAY",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_description_fact_ranks",
+      "type": "ARRAY",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_confidence",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_status",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_review_flags",
+      "type": "ARRAY",
+      "nullable": "YES",
+      "default": null
+    }
+  ],
+  "person_group_membership": [
+    {
+      "name": "person_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "people_group_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "person_identity_fact": [
+    {
+      "name": "person_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "fact_rank",
+      "type": "smallint",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "fact_kind",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "fact_text",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "scripture_refs",
+      "type": "ARRAY",
+      "nullable": "NO",
+      "default": "'{}'::text[]"
+    },
+    {
+      "name": "support_type",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "confidence",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "person_relationship": [
+    {
+      "name": "person_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "related_person_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "rel_type",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "place": [
+    {
+      "name": "id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "place_num",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "place_lookup",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "kjv_name",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "esv_name",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "latitude",
+      "type": "double precision",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "longitude",
+      "type": "double precision",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "feature_type",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "feature_sub_type",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "display_title",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "aliases",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "slug",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "root_place_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "duplicate_of_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "raw",
+      "type": "jsonb",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "strongs",
+      "type": "ARRAY",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "tipnr_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_title",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_disambiguation_label",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_short_description",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_prominence",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_basis",
+      "type": "ARRAY",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_title_fact_ranks",
+      "type": "ARRAY",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_description_fact_ranks",
+      "type": "ARRAY",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_confidence",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_status",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "identity_review_flags",
+      "type": "ARRAY",
+      "nullable": "YES",
+      "default": null
+    }
+  ],
+  "place_identity_fact": [
+    {
+      "name": "place_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "fact_rank",
+      "type": "smallint",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "fact_kind",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "fact_text",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "scripture_refs",
+      "type": "ARRAY",
+      "nullable": "NO",
+      "default": "'{}'::text[]"
+    },
+    {
+      "name": "support_type",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "confidence",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "tipnr_individual": [
+    {
+      "name": "tipnr_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "ustrong",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "category",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "unified_name",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "first_ref",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "first_book_num",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "first_chapter",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "first_verse",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "type",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "summary",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "briefest",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "brief",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "short",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "article",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "parents_raw",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "siblings_raw",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "partners_raw",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "offspring_raw",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "tribe_nation",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "header_raw",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    }
+  ],
+  "tipnr_name": [
+    {
+      "name": "tipnr_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "kind",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "tipnr_ref": [
+    {
+      "name": "tipnr_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "book_num",
+      "type": "integer",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "chapter",
+      "type": "integer",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "verse",
+      "type": "integer",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "tipnr_strong": [
+    {
+      "name": "tipnr_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "dstrong",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "estrong",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "heb_grk",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    }
+  ],
+  "verse": [
+    {
+      "name": "id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "book_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "chapter_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "osis_ref",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "verse_num",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "verse_seq",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "kjv_text",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "year_num",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "raw",
+      "type": "jsonb",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "verse_people_group": [
+    {
+      "name": "verse_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "people_group_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "verse_person": [
+    {
+      "name": "verse_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "person_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "verse_place": [
+    {
+      "name": "verse_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "place_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    }
+  ],
+  "verse_translation": [
+    {
+      "name": "translation_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "verse_id",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "source_ref",
+      "type": "text",
+      "nullable": "NO",
+      "default": null
+    },
+    {
+      "name": "verse_text",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "status",
+      "type": "text",
+      "nullable": "NO",
+      "default": "'present'::text"
+    }
+  ],
+  "wlc_word": [
+    {
+      "name": "id",
+      "type": "bigint",
+      "nullable": "NO",
+      "default": "nextval('wlc_word_id_seq'::regclass)"
+    },
+    {
+      "name": "book_num",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "chapter",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "verse",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "word_pos",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "ref",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "oshb_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "surface",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "lemma",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "prefix",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "strong",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "strong_full",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "morph",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "verse_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    }
+  ],
+  "word": [
+    {
+      "name": "id",
+      "type": "bigint",
+      "nullable": "NO",
+      "default": "nextval('word_id_seq'::regclass)"
+    },
+    {
+      "name": "book_num",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "chapter",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "verse",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "word_num",
+      "type": "integer",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "ref",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "lang",
+      "type": "character",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "text_type",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "surface",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "translit",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "gloss",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "dstrong",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "dstrongs_all",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "morph",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "lemma",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "name_ref",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    },
+    {
+      "name": "verse_id",
+      "type": "text",
+      "nullable": "YES",
+      "default": null
+    }
+  ]
+}
