@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.0-rc.4
+
+Corrected the verse-to-person link for Mark 1:30. Simon in the account of
+healing his mother-in-law is Simon Peter.
+
 ## 0.1.0-rc.3
 
 Corrected four verse-to-person links. Luke 4:38 and 5:3 link to Simon Peter,

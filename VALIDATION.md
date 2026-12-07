@@ -1,13 +1,13 @@
 # Release candidate validation
 
-Version: 0.1.0-rc.3
+Version: 0.1.0-rc.4
 
-The RC3 data was built from an isolated restore of RC2. Exact comparison with
-RC2 found four replaced `verse_person` rows, all covered by the correction
-manifest. The complete `verse_person` table contains 28,236 links. The other
-32 table exports match RC2 byte for byte. Reapplying the manifest made no
-further changes. Replaying the pinned Theographic source with its loader
-reproduced all 28,236 links exactly.
+The RC4 data was built from an isolated restore of RC3. Exact comparison with
+RC3 found one replaced `verse_person` row at Mark 1:30. The complete
+`verse_person` table contains 28,236 links. The other 32 table exports match RC3
+byte for byte. Reapplying the correction manifest made no further changes.
+Replaying the pinned Theographic source with its loader reproduced all 28,236
+links exactly.
 
 Completed checks:
 
