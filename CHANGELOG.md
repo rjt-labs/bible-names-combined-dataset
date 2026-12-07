@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.0-rc.3
+
+Corrected four verse-to-person links. Luke 4:38 and 5:3 link to Simon Peter,
+Acts 23:35 links to the governor Felix, and Hebrews 4:8 links to Joshua son of Nun.
+
 ## 0.1.0-rc.2
 
 Corrected 15 verse-to-person links that conflated the Pharaoh confronted by

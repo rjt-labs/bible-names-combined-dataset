@@ -68,5 +68,5 @@ components remain public domain. Source code is covered separately by
 
 ## Release status
 
-Version `0.1.0-rc.2` is a release candidate. See `VALIDATION.md` for checks performed
+Version `0.1.0-rc.3` is a release candidate. See `VALIDATION.md` for checks performed
 and `LIMITATIONS.md` for unresolved data-quality issues.
