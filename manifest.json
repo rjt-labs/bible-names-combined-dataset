@@ -1,6 +1,6 @@
 {
   "title": "Bible Names: A Combined Dataset",
-  "version": "0.1.0-rc.1",
+  "version": "0.1.0-rc.2",
   "repository": "rjt-labs/bible-names-combined-dataset",
   "license": "CC-BY-SA-4.0",
   "tables": {
@@ -32,11 +32,11 @@
     "tipnr_strong": 5308,
     "verse": 31102,
     "verse_people_group": 13,
-    "verse_person": 28240,
+    "verse_person": 28236,
     "verse_place": 7310,
     "verse_translation": 31102,
     "wlc_word": 306785,
     "word": 447748
   },
-  "status": "release candidate; publication checks pending"
+  "status": "release candidate"
 }

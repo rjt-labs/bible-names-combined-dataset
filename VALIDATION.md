@@ -1,6 +1,13 @@
 # Release candidate validation
 
-Version: 0.1.0-rc.1
+Version: 0.1.0-rc.2
+
+The RC2 data was built from an isolated restore of RC1. Exact comparison with
+RC1 found 15 removed and 11 added rows in `verse_person`, all covered by the
+Pharaoh correction manifest. The other 32 table exports match RC1 byte for byte.
+The correction step was rerun against the corrected data and made no further changes.
+A replay of the Theographic loader against the pinned source reproduced all
+28,236 verse-person rows exactly.
 
 Completed checks:
 

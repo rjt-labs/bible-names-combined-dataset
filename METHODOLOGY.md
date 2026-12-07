@@ -2,7 +2,10 @@
 
 Theographic IDs and canonical verse references provide the common entity and
 reference backbone. Source records are retained in `raw` JSON columns where
-available, alongside normalized columns and explicit relationship tables.
+available, alongside normalized columns and explicit relationship tables. The
+Theographic loader applies reviewed verse-to-person corrections from
+`db/verse_person_corrections.csv` to the normalized links. The manifest records
+canonical verse references, stable person lookups, and evidence for each correction.
 
 TIPNR records are matched to people and places using names, aliases, categories,
 and verse-set overlap. Crosswalk tables record method, confidence, overlap, and

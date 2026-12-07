@@ -24,6 +24,11 @@ import os
 import sys
 from pathlib import Path
 
+if __package__:
+    from .verse_person_corrections import apply_corrections
+else:
+    from verse_person_corrections import apply_corrections
+
 try:
     import psycopg
 except ImportError:
@@ -350,7 +355,8 @@ def main() -> None:
                             "VALUES (%s,%s) ON CONFLICT DO NOTHING", vpl)
             cur.executemany("INSERT INTO verse_people_group (verse_id,people_group_id) "
                             "VALUES (%s,%s) ON CONFLICT DO NOTHING", vpg)
-            print(f"  verse_person: {len(vp)}")
+            removed, inserted = apply_corrections(cur)
+            print(f"  verse_person: {len(vp)} source links, {removed} stale links removed, {inserted} corrected links added")
             print(f"  verse_place: {len(vpl)}")
             print(f"  verse_people_group: {len(vpg)}")
 
